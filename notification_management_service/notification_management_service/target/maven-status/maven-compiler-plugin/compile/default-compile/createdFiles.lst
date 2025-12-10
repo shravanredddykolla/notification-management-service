@@ -1,0 +1,3 @@
+co\shravan\notification_management_service\controller\MasterController.class
+co\shravan\notification_management_service\advice\GlobalExceptionHandler.class
+co\shravan\notification_management_service\NotificationManagementServiceApplication.class
